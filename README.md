@@ -17,7 +17,6 @@ data/reference_photos/     clean reference photos of 14 labels (for viewing only
 results/results.xlsx       output of run_all.py from the code in this repo (all 20 images x 16 pipelines)
 results/results_presentation.xlsx          results used in our presentation (see note below)
 results/results_summary_presentation.xlsx  summary tables built from the presentation results
-docs/index.html            GitHub Pages project page
 requirements.txt
 ```
 
