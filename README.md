@@ -108,4 +108,6 @@ about 9 to 10 of 20 images), but individual curvature numbers differ. The summar
 
 ## Team
 
-Add your names and ECE 253 course info here.
+Arpana Bhagyanathan
+Deepthi Mutyam
+Pranav Deshpande
