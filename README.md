@@ -5,8 +5,6 @@ project corrects three artifacts (**glare**, **curvature**, **shading**) before 
 Tesseract, and measures the effect on character error rate (CER). Every artifact alone and
 every ordered pair and triple is tested, 16 pipelines per image including the raw baseline.
 
-Project page: see `docs/index.html` (enable GitHub Pages on the `/docs` folder).
-
 ## Repository layout
 
 ```
