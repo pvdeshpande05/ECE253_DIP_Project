@@ -1,0 +1,8 @@
+opencv-python>=4.5
+numpy>=1.21
+openpyxl>=3.0
+pandas>=1.3
+pytesseract>=0.3.10
+# System package (not pip): Tesseract OCR engine, e.g.
+#   Ubuntu/Colab: sudo apt-get install tesseract-ocr
+#   macOS:        brew install tesseract
